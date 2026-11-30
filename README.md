@@ -5,6 +5,7 @@ https://x.com/somayyeh1990/status/2109487
  I like seeing the bigger picture become clearer
 https://x.com/somayyeh1990/status/2103693206642631161?s=20
 Future of humiI enjoy following the work behind these updates.
+The next stage could bring better results.
 
 https://x.com/somayyeh1990/status/2101600108118675705?s=20
 the latest update looks promising
