@@ -6,7 +6,7 @@ https://x.com/somayyeh1990/status/2109487
 https://x.com/somayyeh1990/status/2103693206642631161?s=20
 Future of humiI enjoy following the work behind these updates.
 The next stage could bring better results.
-
+https://x.com/somayyeh1990/status/2127811594084073627?a=wIa8kukImTYn33Yqcaw&s=20
 https://x.com/somayyeh1990/status/2101600108118675705?s=20
 the latest update looks promising
 Castleton had no lawyer and the other side’s record against him. Cheap independent review matters most for people who cannot pay for someone to question the evidence.
