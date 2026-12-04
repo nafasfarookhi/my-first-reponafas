@@ -10,3 +10,4 @@ https://x.com/somayyeh1990/status/2127811594084073627?a=wIa8kukImTYn33Yqcaw&s=20
 https://x.com/somayyeh1990/status/2101600108118675705?s=20
 the latest update looks promising
 Castleton had no lawyer and the other side’s record against him. Cheap independent review matters most for people who cannot pay for someone to question the evidence.https://x.com/somayyeh1990/status/2127990022783615153?a=lUUoVBiMuaCwVAHaU4E&s=20
+https://x.com/somayyeh1990/status/2128470933551685937?a=sVu6d3xWFxlTtINUQNc&s=20
